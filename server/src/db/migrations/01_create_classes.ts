@@ -1,5 +1,4 @@
-// eslint-disable-next-line no-unused-vars
-import Knex from 'knex';
+import type { Knex } from 'knex';
 
 export async function up(knex: Knex) {
   return knex.schema.createTable('classes', (table) => {

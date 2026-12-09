@@ -84,7 +84,7 @@ export default class ClassesController {
       await trx.commit();
 
       return res.status(201).send();
-    } catch (err) {
+    } catch {
       await trx.rollback();
 
       return res.status(400).json({ error: 'Unexpected error while creating new class.' });
